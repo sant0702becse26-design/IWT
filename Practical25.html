@@ -1,0 +1,54 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Attachment</title>
+
+    <style>
+        body {
+            background-image: url("image.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .content {
+            background-color: white;
+            padding: 20px;
+            height: 1000px;
+        }
+
+        .local {
+            height: 150px;
+            width: 300px;
+            overflow: auto;
+            background-image: url("image.jpg");
+            background-attachment: local;
+            background-size: cover;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Background Attachment</h1>
+
+    <div class="content">
+        <p>Fixed Background Example</p>
+
+        <div class="local">
+            <p>Local Background Example</p>
+            <p>Scroll this box to see the background.</p>
+            <p>CSS background attachment example.</p>
+            <p>More content for scrolling.</p>
+        </div>
+
+        <p>Scroll the webpage to see the fixed background.</p>
+    </div>
+
+</body>
+</html>
+```
+
+**Note:** The default background attachment is `scroll`. This program demonstrates `fixed` and `local` explicitly.
