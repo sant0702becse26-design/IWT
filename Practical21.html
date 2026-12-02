@@ -1,0 +1,58 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positioning</title>
+
+    <style>
+        .static {
+            position: static;
+            background-color: lightblue;
+        }
+
+        .relative {
+            position: relative;
+            left: 30px;
+            background-color: lightgreen;
+        }
+
+        .parent {
+            position: relative;
+            height: 150px;
+            background-color: lightyellow;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 30px;
+            right: 20px;
+            background-color: pink;
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: orange;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>CSS Positioning</h1>
+
+    <div class="static">Static Position</div><br>
+
+    <div class="relative">Relative Position</div><br>
+
+    <div class="parent">
+        Parent Element
+        <div class="absolute">Absolute Position</div>
+    </div>
+
+    <div class="fixed">Fixed Position</div>
+
+</body>
+</html>
+```
