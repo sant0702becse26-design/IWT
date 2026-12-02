@@ -1,0 +1,40 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Elements</title>
+
+    <style>
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+        }
+
+        p::first-line {
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Welcome to CSS</h1>
+
+    <p>
+        CSS is a stylesheet language.
+        It is used to design attractive webpages.
+    </p>
+
+</body>
+</html>
+```
